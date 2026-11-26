@@ -1,78 +1,84 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🏔️ NorthView — Property Management
 
-Currently, two official plugins are available:
+![Preview](./northview.png)
+### Luxury Living in Perfect Places
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A cinematic, dark-themed landing page for a luxury vacation rental and property management brand, built with **React**, **Tailwind CSS** and **GSAP**.
 
-## React Compiler
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Overview
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**NorthView** is a premium front-end concept for a vacation rental and property management company. It combines a deep navy and gold palette, elegant serif typography, and smooth scroll-driven animations to create a high-end, immersive experience.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The goal of the project is to show how **React + Tailwind CSS + GSAP** can produce a polished, production-quality landing page.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
+## 🎯 Features
+
+- 🎬 **Cinematic hero section** with a floating property card, an occupancy badge, a rating summary and a live "starting from" price
+- 🔍 **Booking search bar** with destination and guest selectors
+- 🏷️ **Infinite marquee** of property categories (Ski Chalets, Countryside Estates, Mountain Retreats…)
+- 💎 **Diamond-shaped image gallery** in the "Why Manage With Us" section
+- 🏡 **Featured properties slider** with favorite buttons and location tags
+- 🛠️ **Six service cards** covering marketing, photography, guest services, maintenance, cleaning and owner reporting
+- 📊 **Animated counters** (1,250+ reviews, 98% occupancy, 320+ properties, 24/7 support)
+- 🌅 **Featured getaway section** with a parallax background and a booking card
+- 👤 **Owner onboarding steps**: Consultation → List & Launch → Host & Care → Get Paid
+- 📱 **Fully responsive** on mobile, tablet and desktop
+- ⚡ **Fast and lightweight**, powered by Vite
+
+
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm, yarn or pnpm
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/your-username/northview.git
+
+# 2. Go to the project folder
+cd northview
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the dev server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open **http://localhost:5173** in your browser.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Build for production
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
+npm run preview
 ```
+
+<div align="center">
+
+⭐ If you like this project, give it a star!
+
+Made with ❤️ using React, Tailwind CSS & GSAP
+
+</div>
